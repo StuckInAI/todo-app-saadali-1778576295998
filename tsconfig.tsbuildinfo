@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/layout/Header.tsx","./src/components/todo/TodoFilters.tsx","./src/components/todo/TodoInput.tsx","./src/components/todo/TodoItem.tsx","./src/components/todo/TodoList.tsx","./src/hooks/useTodos.ts","./src/pages/Home.tsx","./src/types/index.ts"],"version":"5.9.3"}
